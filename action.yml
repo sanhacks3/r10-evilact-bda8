@@ -1,0 +1,6 @@
+name: a
+runs:
+  using: composite
+  steps:
+    - run: echo "EVILRAN"
+      shell: bash
